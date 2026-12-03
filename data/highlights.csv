@@ -1,0 +1,19 @@
+month,kind,text
+2026-08,Highlight,Predictive Maintenance: paper accepted for presentation at NILES 2026
+2026-08,Highlight,Digital Twin: network topology emulation completed and PPO benchmarking started
+2026-09,Highlight,Digital Twin: calibrated network digital twin (Point 1) completed on 10 Sep
+2026-09,Highlight,Digital Twin: TwinNet work published at NILES 2026
+2026-09,Highlight,Predictive Maintenance: Jetson Orin Nano Super configured and NILES 2026 presentation completed
+2026-09,Highlight,Agentic AI on Edge Devices: project started on 1 Sep
+2026-10,Highlight,Digital Twin: all three framework points completed on three topologies; TwinVET submitted to JAC-ECC 2026
+2026-10,Highlight,Predictive Maintenance: integrated pipeline running on the Jetson; accepted for ADIPEC 2026 as an interactive prototype
+2026-10,Highlight,Vision-LSTM Captioning: EvidenceViL-Cap proposal finalised
+2026-10,Highlight,"New joiners: Shrouk Shaker, Hana Nabhan's quantization team, Yousof Mohamed and Amr Moussa started reporting"
+2026-11,Highlight,Digital Twin: TwinVET accepted at JAC-ECC 2026; framework journal paper draft awaiting supervisor comments
+2026-11,Highlight,Predictive Maintenance: project showcased at the UAEU booth at ADIPEC 2026 (3 Nov)
+2026-11,Highlight,IoT Security: 33-page OntoNeuroTIDS manuscript written; two groups started practical work
+2026-11,Highlight,Quantization: paper fully written and reviewed by Dr. Bassem; submission planned for December
+2026-11,Highlight,"Agentic AI on Edge Devices: three glucose models trained (TCN, GRU, Ridge); GBM and comparison next"
+2026-11,Upcoming,Quantization paper: final revision and submission (Dec 2026)
+2026-11,Upcoming,Predictive Maintenance: journal writing target (31 Dec 2026)
+2026-11,Upcoming,Predictive Maintenance: Jetson vs. Raspberry Pi evaluation (Dec 2026)

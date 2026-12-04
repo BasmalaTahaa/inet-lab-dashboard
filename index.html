@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INet Lab Pulse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="wrap">
+  <div class="top">
+    <div class="brand"><span class="mark">INet</span><span>Intelligent Computer Networks Research Group</span></div>
+    <div class="pi">PI · Dr. Bassem Mokhtar</div>
+  </div>
+  <div class="head">
+    <div>
+      <div class="eyebrow" id="hudEyebrow">INet Lab · whole network</div>
+      <h1 id="hudTitle">INet Lab</h1>
+      <p id="hudSub">Every member is a node, every track a hub, and every uploaded report a packet that reaches the core.</p>
+    </div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="stage">
+    <canvas id="net" role="img" aria-label="The lab drawn as a network: the INet core in the centre, one hub per research track, one node per member. The same information is listed in the tables below."></canvas>
+    <button id="play" type="button">▶ Play the lab's growth</button>
+    <span class="hint">hover a node · click to jump to its track</span>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Choose all months or one month"><div class="wrap"><div class="rail-in" id="rail"><span class="ind" id="ind"></span></div></div></nav>
+
+<main class="wrap" id="app"><p class="cap">Loading the lab data…</p></main>
+<footer><div class="wrap">INet Lab · Principal Investigator: Dr. Bassem Mokhtar · <span id="updated"></span> · use ← → to move between months</div></footer>
+<div class="tip" id="tip" role="tooltip"></div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
